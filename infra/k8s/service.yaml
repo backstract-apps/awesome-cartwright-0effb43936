@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: awesome-cartwright-0effb43936-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: awesome-cartwright-0effb43936
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
